@@ -1,6 +1,6 @@
 # Boids in Ros2
 - Michael Jenz
-- Winter 2025
+- Winter 2026
 
 https://github.com/user-attachments/assets/91a0a227-35fd-4751-b333-62c2ec5786ab
 
