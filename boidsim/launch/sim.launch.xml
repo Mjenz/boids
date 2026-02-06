@@ -1,0 +1,7 @@
+<launch>
+  
+  <node pkg="boidsim" exec="boidnode"/>   
+
+  <node pkg="rviz2" exec="rviz2" args="-d $(find-pkg-share boidsim)/config/boidsim.xml"/>  
+
+</launch>
